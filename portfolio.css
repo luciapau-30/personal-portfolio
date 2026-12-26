@@ -8,3 +8,18 @@
 .card-visual.demo-media{padding:15px 20px}.card-visual.demo-media video{height:100%;width:100%;object-fit:contain;border-radius:5px;background:#1e2628}.card-visual.carpool.demo-media video{background:#751822}.card-visual.pantry.demo-media video{background:#decdbd}
 @media(min-width:851px){.site-header{position:sticky;top:0;z-index:10;background:rgba(248,247,242,.96);backdrop-filter:blur(12px);padding-block:17px}.section,.contact,.card,.feature-wrap{scroll-margin-top:92px}}
 @media(prefers-reduced-motion:no-preference){.button,.text-link,.card-details summary{transition:color .14s,background-color .14s}.feature-wrap,.card{transition:border-color .18s}.feature-wrap:hover,.card:hover{border-color:#a0bcb3}}
+
+/* Three-photo introduction — original photographs, with responsive crops. */
+.hero-gallery{display:grid;grid-template-columns:minmax(0,1.17fr) minmax(0,.83fr);grid-template-rows:clamp(200px,22vw,278px) 155px;gap:10px;min-width:0}
+.hero-gallery figure{margin:0;min-width:0;overflow:hidden;border-radius:6px;position:relative;background:var(--deep)}
+.hero-photo img,.hero-ocean img{width:100%;height:100%;display:block;object-fit:cover}
+.hero-headshot img{object-position:50% 30%}
+.hero-gymnastics img{object-position:50% 50%}
+.hero-ocean{grid-column:1/-1;display:flex;align-items:flex-end}
+.hero-ocean img{position:absolute;inset:0;object-position:center 51%}
+.hero-ocean::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,33,42,.82),rgba(10,33,42,.12) 85%);pointer-events:none}
+.hero-ocean .art-caption{padding:17px 23px;z-index:1}
+.hero-ocean .art-caption strong{font-size:clamp(1.45rem,2.5vw,1.95rem)}
+.hero-ocean .art-caption p{font-size:.83rem;margin-top:5px}
+@media(max-width:850px){.hero-gallery{grid-template-rows:clamp(190px,26vw,245px) 141px}}
+@media(max-width:650px){.hero-gallery{margin-top:25px;grid-template-rows:clamp(205px,55vw,310px) 142px;gap:8px}.hero-ocean .art-caption{padding:16px 18px}}
