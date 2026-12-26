@@ -1,22 +1,25 @@
-# Lucia Paulino · Portfolio
+# Lucía Paulino — Personal portfolio
 
-**Live site:** https://luciapau-30.github.io/personal-portfolio/
+Single-page engineering portfolio with featured work, project case studies, embedded demos, professional experience, personal background, technical toolkit, and reading recommendations.
 
-My personal site: projects, experience, resume, and some favorite books, movies and music. Built from scratch with plain HTML and CSS, without a framework or template.
+**Live:** https://luciapau-30.github.io/personal-portfolio/
 
-## Pages
+## Preview locally
 
-| Page | What's there |
-| --- | --- |
-| `index.html` | Landing page |
-| `about.html` | Background, experience, education, organizations |
-| `projects.html` | Project write-ups with demo videos |
-| `reading.html` | Recommendations: books, movies, TV, albums, food |
+This is a dependency-free static site. From the repository root:
 
-## Run locally
+```sh
+python3 -m http.server 8000
+```
 
-Open `index.html` in a browser. No build step is needed.
+Open http://localhost:8000/. The existing recommendations page, project media, photos, résumé PDF and other assets are retained.
 
-## Deployment
+## Files
 
-Served with GitHub Pages from the `main` branch, repository root.
+- `index.html` — one-page portfolio with in-page navigation and expandable project details
+- `portfolio.css` — responsive styles
+- `reading.html` — original full reading, film, music and TV recommendations
+- `LUCIA_C_PAULINO_RESUME.pdf` — downloadable résumé; replace with a verified current general résumé when ready
+- Existing project screenshots, demo videos and photographs remain in the repository.
+
+Hosted with GitHub Pages; no build process required.

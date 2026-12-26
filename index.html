@@ -1,64 +1,58 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <title>Lucia Paulino</title>
-
-    <link rel="icon" href="favicon.svg">
-    <link rel="stylesheet" href="styles.css">
-  </head>
-
-  <body>
-    <main class="landing-page">
-      <div class="landing-image" aria-label="Landing photo placeholder">
-        <header class="landing-nav">
-          <a class="landing-name" href="index.html">Lucia Paulino</a>
-
-          <nav aria-label="Main navigation">
-            <a href="about.html">about me :)</a>
-            <a href="projects.html">projects</a>
-            <a href="reading.html">my recs</a>
-            <a href="LUCIA_C_PAULINO_RESUME.pdf">resume</a>
-          </nav>
-        </header>
-      </div>
-
-      <section class="landing-showcase">
-        <div class="section-tile-grid">
-          <a href="about.html" class="section-tile about-tile">
-            <div class="tile-art" aria-hidden="true"></div>
-
-            <h2>about me :)</h2>
-            <p>my story</p>
-          </a>
-
-          <a href="projects.html" class="section-tile projects-tile">
-            <div class="tile-art" aria-hidden="true"></div>
-
-            <h2>projects</h2>
-            <p>designed and built</p>
-          </a>
-
-          <a href="reading.html" class="section-tile reading-tile">
-            <div class="tile-art" aria-hidden="true"></div>
-
-            <h2>my recs</h2>
-            <p>books, movies, albums, food</p>
-          </a>
-
-          <a
-            href="LUCIA_C_PAULINO_RESUME.pdf"
-            class="section-tile resume-tile"
-          >
-            <div class="tile-art" aria-hidden="true"></div>
-
-            <h2>resume</h2>
-            <p>experience, skills, etc.</p>
-          </a>
-        </div>
-      </section>
-    </main>
-  </body>
-</html>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Lucía Paulino — Computer Engineering and Computer Science at USC. Software, systems, applied AI and sports technology.">
+<meta name="theme-color" content="#f8f7f2">
+<title>Lucía Paulino | Engineering portfolio</title>
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="portfolio.css">
+</head>
+<body id="top">
+<a class="skip" href="#work">Skip to selected work</a>
+<div class="wrap">
+<header class="site-header">
+<a class="brand" href="#top" aria-label="Lucía Paulino, home"><span class="brand-mark" aria-hidden="true">lp</span>Lucía Paulino</a>
+<nav class="nav" aria-label="Main navigation"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#toolkit">Toolkit</a><a href="#reading">Reading</a><a class="nav-resume" href="LUCIA_C_PAULINO_RESUME.pdf" target="_blank" rel="noopener">Résumé ↗</a></nav>
+</header>
+<main>
+<section aria-labelledby="intro-title" class="hero" id="intro">
+<div><p class="eyebrow">USC Viterbi · Computer Engineering &amp; Computer Science</p><h1 id="intro-title">Hi, I'm Lucía<span>Paulino.</span></h1>
+<p class="lead">I build software and systems for the things I care about — from sports analytics and applied AI to networking and hardware. <strong>Former Panama national team gymnast.</strong></p>
+<div class="actions"><a class="button primary" href="#work">Explore my work <span class="arrow" aria-hidden="true">↓</span></a><a class="button secondary" href="https://github.com/luciapau-30" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a class="button secondary" href="https://www.linkedin.com/in/luc%C3%ADa-paulino-43571a304" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>
+</div><div class="hero-gallery" aria-label="Portrait, gymnastics, and home"><figure class="hero-photo hero-headshot"><img src="about-pics/lucia-headshot.webp" width="1516" height="1136" alt="Professional portrait of Lucía Paulino" fetchpriority="high"></figure><figure class="hero-photo hero-gymnastics"><img src="about-pics/lucia-gymnastics.webp" width="1244" height="1492" alt="Lucía performing a flip on the balance beam at a gymnastics competition"></figure><figure class="hero-ocean"><img src="landing-ocean.jpg" width="2048" height="1365" alt="Ocean waves"><figcaption class="art-caption"><strong>From Panama<br>to Los Angeles.</strong><p>Engineer, builder, athlete.</p></figcaption></figure></div>
+</section>
+<div class="stats" aria-label="Highlights"><div class="stat"><strong>USC</strong><span>Viterbi · Presidential Scholar</span></div><div class="stat"><strong>KPMG</strong><span>2026 technology consulting intern</span></div><div class="stat"><strong>5×</strong><span>Panama national gymnastics team</span></div></div>
+<section class="section" id="work" aria-labelledby="work-title">
+<div class="section-head"><div><h2 id="work-title">Selected work.</h2><p>Personal projects, software engineering, and systems.</p></div><a class="text-link" href="https://github.com/luciapau-30" target="_blank" rel="noopener noreferrer">All repositories ↗</a></div>
+<article class="feature-wrap" id="gymnastics"><div class="feature"><div class="feature-content"><p class="eyebrow">Featured project · Sports analytics</p><h3>NCAA Gymnastics Recruit Database</h3><p>After years in competitive gymnastics, I built the recruiting analytics tool I wished existed: searchable athlete rankings, school commitments, regional analysis and exportable data.</p><ul class="stack" aria-label="Technical stack"><li>Python</li><li>pandas</li><li>Streamlit</li><li>Plotly</li><li>pytest</li><li>GitHub Actions</li></ul><div class="actions"><a class="button primary" href="https://gymnastics-recruits-ohrtqszxjbcf5voognscce.streamlit.app/" target="_blank" rel="noopener noreferrer">Open app ↗</a><a class="button secondary" href="https://github.com/luciapau-30/gymnastics-recruits" target="_blank" rel="noopener noreferrer">Repository ↗</a></div></div><div class="feature-visual"><div class="gym-visual" role="img" aria-label="Dataset overview: 3,536 athletes with ratings based on season-high scores across vault, bars, beam and floor"><p class="gym-label">NCAA recruiting dataset</p><div class="gym-total">3,536</div><p class="gym-sub">athlete records · documented dataset snapshot</p><div class="mini-divider"></div><p class="gym-label">Four event season highs</p><div class="events"><span class="event">Vault</span><span class="event">Bars</span><span class="event">Beam</span><span class="event">Floor</span></div><p class="gym-note">Ratings require data for all four events.</p></div></div></div><details class="card-details"><summary>Data pipeline & methodology</summary><div class="detail-copy"><div><h4>What I built</h4><ul><li>A pandas pipeline that normalizes inconsistent level codes, clubs, regions, and season-high scores.</li><li>A Streamlit dashboard with filtered rankings, school and region analyses, and CSV export.</li><li>A reproducible rating calculation with pytest tests and GitHub Actions.</li></ul></div><div><h4>Engineering trade-offs</h4><ul><li>Incomplete event records remain unrated rather than being penalized with a zero.</li><li>The current rating uses mean event highs and a perfect-10 bonus; a different bonus weighting is a documented future experiment.</li><li>The dataset excludes birth dates and social handles. Source results may be incomplete or out of date.</li></ul></div></div></details></article>
+<div class="grid"><article id="piece-of-mind" class="card"><div class="card-visual piece"><img class="logo-img" loading="lazy" src="piece-of-mind-icon.jpg" alt="Piece of Mind project icon"><div class="pipeline" role="img" aria-label="Menu image, structured ingredient extraction, rule-based compatibility check"><span>Menu image</span><span>Vision extraction</span><span>Validated rules</span></div></div><div class="card-body"><p class="eyebrow">Applied AI · Backend</p><h3>Piece of Mind</h3><p>A dietary-screening prototype inspired by navigating restaurant menus with celiac disease. Combines AI extraction with transparent, deterministic checks.</p><ul class="stack" aria-label="Technical stack"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>LLM evaluation</li></ul><details class="card-details"><summary>Technical details</summary><div class="detail-copy"><h4>Backend and evaluation</h4><ul><li>JWT authentication, Argon2 password hashing, SQLAlchemy and Alembic migrations.</li><li>Versioned vision prompts, a user review step, JSON validation, and rule-based scoring.</li><li>Evaluation harness tracks ingredient precision and recall, invented ingredients, latency and token usage.</li></ul><p>Working backend and browser prototype with 22 passing automated tests reported in its README. Not deployed to production; dietary screening is not a guarantee of allergy safety.</p></div></details><div class="card-links"><a class="text-link" href="https://github.com/luciapau-30/menu-assistant" target="_blank" rel="noopener noreferrer">Repository ↗</a></div></div></article><article id="carpoolz" class="card"><div class="card-visual carpool demo-media"><video controls playsinline preload="none" poster="carpoolz-thumbnail.png" aria-label="Existing Carpoolz demonstration"><source src="carpoolz-demo.mp4" type="video/mp4">Your browser does not support embedded video.</video></div><div class="card-body"><p class="eyebrow">Full-stack · Algorithms</p><h3>Carpoolz</h3><p>A ride coordination app built for USC Ski & Snowboard, with rule-based matching for about 50 riders, real-time updates, and change requests.</p><ul class="stack" aria-label="Technical stack"><li>React</li><li>Supabase</li><li>PostgreSQL</li><li>JavaScript</li></ul><details class="card-details"><summary>Technical details</summary><div class="detail-copy"><h4>Matching algorithm</h4><ul><li>Filter cars by overlapping availability and capacity.</li><li>Score eligible rides using preferred dates and skiing plans; greedily assign outbound and return journeys.</li><li>Separate pure matching functions from the React interface, with a unit-test suite.</li></ul><p>Public version excludes organizer access pending proper authentication.</p></div></details><div class="card-links"><a class="text-link" href="https://github.com/luciapau-30/carpoolz" target="_blank" rel="noopener noreferrer">Repository ↗</a></div></div></article><article id="smartpantry" class="card"><div class="card-visual pantry demo-media"><video controls playsinline preload="none" poster="smartpantry-thumbnail.png" aria-label="Existing SmartPantry demonstration"><source src="smartpantry-demo.mp4" type="video/mp4">Your browser does not support embedded video.</video></div><div class="card-body"><p class="eyebrow">Backend · Team project</p><h3>SmartPantry</h3><p>A pantry and recipe management app that suggests recipes based on available ingredients and preferences. I built the recommendation engine and backend features.</p><ul class="stack" aria-label="Technical stack"><li>Java</li><li>JDBC</li><li>MySQL</li><li>WebSockets</li></ul><details class="card-details"><summary>Technical details</summary><div class="detail-copy"><h4>My contributions</h4><ul><li>Weighted recommendation engine using pantry coverage, preferences and popularity.</li><li>An 11-table schema and REST endpoints for pantry, recipes, and user interactions.</li><li>Background expiry checks every 10 minutes with live WebSocket alerts.</li></ul></div></details><div class="card-links"><a class="text-link" href="https://github.com/luciapau-30/smartpantry_" target="_blank" rel="noopener noreferrer">Repository ↗</a></div></div></article><article id="networks" class="card"><div class="card-visual systems"><div class="mini-architecture"><div class="stack-label">Network system</div><div class="system-flow"><span>Client</span><b aria-hidden="true">→</b><span>HTTP proxy</span><b aria-hidden="true">→</b><span>DNS / CDN</span></div><p class="system-caption">Throughput-based video adaptation and DNS load balancing</p></div></div><div class="card-body"><p class="eyebrow">Systems · USC coursework</p><h3>Adaptive Video Delivery</h3><p>A C++ networking project exploring HTTP streaming, throughput measurement, adaptive bitrate selection and DNS-based load balancing.</p><ul class="stack" aria-label="Technical stack"><li>C++</li><li>Linux</li><li>TCP/IP</li><li>DNS</li></ul><details class="card-details"><summary>Technical details</summary><div class="detail-copy"><h4>Engineering focus</h4><ul><li>Measured throughput in the HTTP proxy and selected the bitrate for the next video segment.</li><li>Implemented a DNS server and load balancing for backend content servers.</li><li>Practiced socket programming and observed network behavior.</li></ul><p>Coursework case study. Source code is not linked here pending course sharing rules.</p></div></details><div class="card-links"><a class="text-link" href="#contact">Discuss this project</a></div></div></article><article id="fpga" class="card"><div class="card-visual systems" style="background:#283d39"><div class="mini-architecture"><div class="stack-label">FPGA data path</div><div class="system-flow"><span>Buttons</span><b aria-hidden="true">→</b><span>RTL state machine</span><b aria-hidden="true">→</b><span>VGA output</span></div><p class="system-caption">Synchronous hardware logic · Nexys A7</p></div></div><div class="card-body"><p class="eyebrow">Hardware · USC coursework</p><h3>FPGA Side-Scrolling Game</h3><p>A hardware-based interactive game on a Nexys A7, using Verilog state machines, button controls, VGA graphics and seven-segment debugging.</p><ul class="stack" aria-label="Technical stack"><li>Verilog</li><li>FPGA</li><li>Vivado</li><li>VGA</li></ul><details class="card-details"><summary>Technical details</summary><div class="detail-copy"><h4>Engineering focus</h4><ul><li>Designed gameplay, level selection, pause, collision recovery and restart state transitions.</li><li>Connected debounced physical buttons and sprite rendering to VGA output.</li><li>Verified designs with testbenches and signal timing, then synthesized and tested them on hardware.</li></ul><p>Coursework case study. Source code is not linked here pending course sharing rules.</p></div></details><div class="card-links"><a class="text-link" href="#contact">Discuss this project</a></div></div></article><article id="mammoth" class="card"><div class="card-visual systems" style="background:#335661"><div class="mini-architecture"><div class="stack-label">Mobile data flow</div><div class="system-flow"><span>GPS / lift API</span><b aria-hidden="true">→</b><span>React Native</span><b aria-hidden="true">→</b><span>Ride history</span></div><p class="system-caption">Location, live conditions, and local storage</p></div></div><div class="card-body"><p class="eyebrow">Mobile · Sports technology</p><h3>Go Mammoth</h3><p>A mobile app exploring live ski-lift conditions, GPS ride recording, route mapping, and locally stored ride history.</p><ul class="stack" aria-label="Technical stack"><li>React Native</li><li>Expo</li><li>GPS</li><li>REST APIs</li></ul><details class="card-details"><summary>Technical details</summary><div class="detail-copy"><h4>Engineering focus</h4><ul><li>Integrated lift and weather data from Liftie.info.</li><li>Built modular screens for mountain status, GPS recording and ride history.</li><li>Used local persistence and fallback demo data when the external API is unavailable.</li></ul><p>Personal mobile project; repository includes local setup instructions.</p></div></details><div class="card-links"><a class="text-link" href="https://github.com/luciapau-30/new-mammoth-app" target="_blank" rel="noopener noreferrer">Repository ↗</a></div></div></article></div>
+<div class="xp-row" style="margin-top:18px;border-top:1px solid var(--line)"><div><h3>Reliable Transport Protocol</h3><span class="affiliation">C++ · Linux · Sockets · USC coursework</span></div><div><p>Sender and receiver logic with sliding windows, checksum validation, out-of-order buffering, and timer-based loss recovery using cumulative and selective acknowledgments.</p></div></div>
+</section>
+<section class="section" id="experience"><div class="section-head"><div><h2>Experience.</h2><p>Where I've applied engineering outside the classroom.</p></div></div>
+<div class="xp">
+<div class="xp-row"><div><h3>Technology Consulting Intern</h3><span class="affiliation">KPMG · Panama City</span><span class="date">May – Aug 2026</span></div><div><p>Automated shift-hour allocation using Python and Alteryx, reducing a manual workflow to under two hours. Built a cybersecurity maturity-scoring tool and standardized consulting data across teams.</p></div></div>
+<div class="xp-row"><div><h3>Python Learning Assistant</h3><span class="affiliation">USC · Technology and Applied Computing</span><span class="date">Aug 2026 – Present</span></div><div><p>Review Python code for about 50 students and teach debugging through written feedback and office hours.</p></div></div>
+<div class="xp-row"><div><h3>Computer Science &amp; Math Tutor</h3><span class="affiliation">USC · Student-Athlete Academic Services</span><span class="date">Mar 2025 – Present</span></div><div><p>Tutor 12 Division I athletes individually in algorithms and calculus, adapting technical explanations to each student's background.</p></div></div>
+<div class="xp-row"><div><h3>Software Development &amp; Campus Leadership</h3><span class="affiliation">SCOPE USC · TACTICS USC</span></div><div><p>Co-built a React Native music app in a six-week development sprint and demonstrated it to 20+ users. Help coordinate cybersecurity club outreach and workshops.</p></div></div>
+</div></section>
+<section class="section" id="about"><div class="section-head"><div><h2>A little about me.</h2></div></div>
+<div class="about-story"><img loading="lazy" src="tile-about.jpeg" alt="Personal photograph from my original about page"><div><p>I grew up in Panama and now live and study in Los Angeles. Before engineering, I trained as an elite gymnast, representing Panama on its national team for five years and helping the team earn three international medals.</p><p>Gymnastics taught me how to work through difficult problems, respond to feedback, and keep going when progress isn't linear. I bring that mindset to building products and learning new systems.</p><p>Outside of engineering, I love surfing, snowboarding, running, gymnastics, and reading. I'm fluent in Spanish and English.</p><div class="edu"><h3>University of Southern California</h3><p>B.S. Computer Engineering and Computer Science · Minor in Applied Analytics · Expected May 2028</p><p class="fine">3.77 GPA · Presidential Scholar</p></div></div></div>
+</section>
+<section class="section" id="toolkit"><div class="section-head"><div><h2>My toolkit.</h2><p>The languages, frameworks, and tools I use across my work.</p></div></div>
+<div class="toolkit">
+<section><h3>Programming</h3><ul class="stack" aria-label="Technical stack"><li>Python</li><li>C++</li><li>C</li><li>Java</li><li>Go</li><li>JavaScript</li><li>SQL</li><li>Verilog</li></ul></section>
+<section><h3>Backend &amp; Data</h3><ul class="stack" aria-label="Technical stack"><li>FastAPI</li><li>REST APIs</li><li>PostgreSQL</li><li>MySQL</li><li>SQLAlchemy</li><li>Supabase</li><li>WebSockets</li></ul></section>
+<section><h3>AI &amp; Evaluation</h3><ul class="stack" aria-label="Technical stack"><li>LLM APIs</li><li>PyTorch</li><li>scikit-learn</li><li>pandas</li><li>pytest</li><li>Prompt evaluation</li></ul></section>
+<section><h3>Systems &amp; Networking</h3><ul class="stack" aria-label="Technical stack"><li>Linux</li><li>Docker</li><li>Sockets</li><li>TCP/IP</li><li>DNS</li><li>Wireshark</li></ul></section>
+<section><h3>Digital Design</h3><ul class="stack" aria-label="Technical stack"><li>FPGA prototyping</li><li>RTL</li><li>Vivado</li><li>QuestaSim</li><li>PicoBlaze</li></ul></section>
+<section><h3>Frontend &amp; Collaboration</h3><ul class="stack" aria-label="Technical stack"><li>React</li><li>React Native</li><li>Expo</li><li>Git</li><li>GitHub Actions</li></ul></section>
+</div></section>
+<section class="section" id="reading"><div class="section-head"><div><h2>Outside engineering.</h2><p>A few books I've rated highly, from my existing reading list.</p></div><a class="text-link" href="reading.html">All my recommendations ↗</a></div>
+<div class="books">
+<figure class="book"><img loading="lazy" src="book-covers/project-hail-mary.jpg" alt="Project Hail Mary book cover"><figcaption><strong>Project Hail Mary</strong><span>5/5</span></figcaption></figure><figure class="book"><img loading="lazy" src="book-covers/pachinko.jpg" alt="Pachinko book cover"><figcaption><strong>Pachinko</strong><span>5/5</span></figcaption></figure><figure class="book"><img loading="lazy" src="book-covers/dark-matter.jpg" alt="Dark Matter book cover"><figcaption><strong>Dark Matter</strong><span>5/5</span></figcaption></figure><figure class="book"><img loading="lazy" src="book-covers/a-tale-of-two-cities.jpg" alt="A Tale of Two Cities book cover"><figcaption><strong>A Tale of Two Cities</strong><span>5/5</span></figcaption></figure>
+</div></section>
+<section class="contact" id="contact"><div><h2>Let's talk.</h2><p>I'm interested in software engineering, embedded systems, applied AI, and sports technology.</p></div><div class="actions"><a class="button primary" href="mailto:luciapaulino2024@gmail.com">Email me</a><a class="button secondary" href="https://www.linkedin.com/in/luc%C3%ADa-paulino-43571a304" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a class="button secondary" href="https://github.com/luciapau-30" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></section>
+</main>
+<footer class="footer"><p>© 2026 Lucía Paulino · Panama &amp; Los Angeles</p><div class="footer-links"><a href="#top">Back to top ↑</a><a href="reading.html">My recommendations</a></div></footer>
+</div>
+</body></html>
